@@ -1,0 +1,10 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+streamlit>=1.50
+plotly>=5.20
+yfinance>=0.2.50
+anthropic>=0.40
+python-dotenv>=1.0
+# Optional extra model (the app falls back to Random Forest without it):
+# xgboost>=2.0

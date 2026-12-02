@@ -1,0 +1,19 @@
+{
+  "mode": "paper",
+  "poll_seconds": 300,
+  "symbols": [
+    {"symbol": "RELIANCE.NS", "interval": "1d", "market": "NSE"},
+    {"symbol": "TCS.NS",      "interval": "1d", "market": "NSE"},
+    {"symbol": "INFY.NS",     "interval": "1d", "market": "NSE"}
+  ],
+  "blackout_dates": [],
+  "max_open_positions": 3,
+  "max_drawdown_halt": 0.10,
+  "max_consecutive_error_cycles": 5,
+  "settings": {
+    "use_ml_gate": true,
+    "ml_model": "random_forest",
+    "long_only": true,
+    "allow_fractional": false
+  }
+}
